@@ -16,17 +16,18 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: [hash before coursework changes]
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
-- Self-review: [what you checked in the diff and the outcome]
+- Starting commit: 05908b0fe2dabb7547913bb01edd8004133542c8
+- Reused lab files, tests and examples: 
+- Feature branch and PR: Lab10-deployment , https://github.com/TSCode19/calculator/tree/lab10-deployment, https://github.com/TSCode19/calculator/pull/9
+- Self-review: I made sure that I didn't delete any files and that all the
+files that I added where the ones mentioned in step 1.
 
 ## 2. Test failure, diagnosis and fix
 
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
+- Requirement and retained test: R5 + R7[R number, test file/function]
 - Expected result and actual failure: [your explanation]
 - Before/fix commits: [hashes]
 - Failing/passing local runs: [commands, outcomes and saved log paths]

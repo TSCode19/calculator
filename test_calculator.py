@@ -11,6 +11,9 @@ def test_subtract():
 
 def test_multiply():
 	assert multiply(4, 3) == 12
+	assert multiply("4", "-2") == "-8"
+	assert multiply(5, 0.2) == 1
+	assert multiply(3, ) == "Error"
 
 def test_divide_uneven():
 	# Arrange
