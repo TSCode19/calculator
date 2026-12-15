@@ -33,7 +33,8 @@ missing feature is acceptable; retain the test in the final suite.
 - Failing/passing local runs: python3 -m pytest, test_calculator.py ...F.., TypeError: can't multiply sequence by non-int of type 'str', test_calculator.py:14:
 test_calculator.py ...... 
 - Failing/passing CI runs: https://github.com/TSCode19/calculator/actions/runs/49573193476/job/152644024434?pr=11, 
-- CI diagnosis: [event, runner, job, failed step and useful log message]
+https://github.com/TSCode19/calculator/actions/runs/49578224203
+- CI diagnosis: FAILED test_calculator.py::test_multiply - TypeError: can't multiply sequence by non-int of type 'str'
 - Cause and implementation fix: The assert line for negatives in multiplication was written in strings instead of integers, to fix I just removed the speech marks.
 
 ## 3. Repeatable checks and local hook
