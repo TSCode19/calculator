@@ -8,8 +8,7 @@ from calculator import add, subtract, multiply, divide
 
 
 def process_calculation(operation, a_text, b_text):
-    """Return (status, result, error_code) for one calculation.
-
+    """Return (status, result, error_code) for one calculati
     Inputs are strings. Trim whitespace and use the four imported lab functions.
     Success: ("OK", numeric_result, "").
     The error_code is empty on success because there is no error to report.
@@ -18,4 +17,21 @@ def process_calculation(operation, a_text, b_text):
     Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
     See the brief for the full contract. You may add small helper functions.
     """
+	a_text.replace("	", "")
+	a_text.replace(" ", "")
+	b_text.replace("	", "")
+	b_text.replace(" ", "")
+
+	numA = int(a_text)
+	numB = int(b_text)
+	operation.replace("	", "")
+	operation.replace(" ", "")
+	if(operation == "+"):
+		print("Ok ",  add(numA, numB))
+	if(operation == "*"):
+		print("Ok ", multiply(numA, numB))
+	if(operation == "/"):
+		print("Ok ", divide(numA, numB))
+	if(operation == "-"):
+		print("Ok ", subtract(numA, numB))
     raise NotImplementedError("Complete process_calculation for the coursework")
