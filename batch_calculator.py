@@ -21,17 +21,20 @@ def process_calculation(operation, a_text, b_text):
 	a_text.replace(" ", "")
 	b_text.replace("	", "")
 	b_text.replace(" ", "")
-
+	if(a_text == ""):
+		return("Error")
+	if(b_text == ""):
+		return("Error")
 	numA = int(a_text)
 	numB = int(b_text)
 	operation.replace("	", "")
 	operation.replace(" ", "")
 	if(operation == "+"):
-		print("Ok ",  add(numA, numB))
+		return("Ok ",  add(numA, numB))
 	if(operation == "*"):
-		print("Ok ", multiply(numA, numB))
+		return("Ok ", multiply(numA, numB))
 	if(operation == "/"):
-		print("Ok ", divide(numA, numB))
+		return("Ok ", divide(numA, numB))
 	if(operation == "-"):
-		print("Ok ", subtract(numA, numB))
+		return("Ok ", subtract(numA, numB))
     raise NotImplementedError("Complete process_calculation for the coursework")
