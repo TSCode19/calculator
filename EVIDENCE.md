@@ -25,8 +25,7 @@ files that I added where the ones mentioned in step 1.
 ## 2. Test failure, diagnosis and fix
 
 Plan this before fixing the chosen missing requirement or defect. An initially
-missing feature is acceptable; retain the test in the final suite.
-
+missing feature is acceptable; retain the test in the final
 - Requirement and retained test: R5 + R7, in test_calculator.py I added an assert line to check how a function would handle a negative, decimal and white space.
 - Expected result and actual failure: Negative should return an answer on everything but circle area, deciaml should return an answer on everything, and whitespace should always cause an error. The test on multiply for negative number returned an error.
 - Before/fix commits: a51c7101c95a52250f2b17fc1fecca7ae73d0868 
@@ -34,8 +33,8 @@ missing feature is acceptable; retain the test in the final suite.
 test_calculator.py ...... 
 - Failing/passing CI runs: https://github.com/TSCode19/calculator/actions/runs/49573193476/job/152644024434?pr=11, 
 https://github.com/TSCode19/calculator/actions/runs/49578224203
-- CI diagnosis: FAILED test_calculator.py::test_multiply - TypeError: can't multiply sequence by non-int of type 'str'
-- Cause and implementation fix: The assert line for negatives in multiplication was written in strings instead of integers, to fix I just removed the speech marks.
+- CI diagnosis: FAILED test_calculator.py::test_multiply - TypeError: can't multiply sequence by non-int of type 'str', when testing process calculation I also inputed the operator in the wrong place causing an error
+- Cause and implementation fix: The assert line for negatives in multiplication was written in strings instead of integers, to fix I just removed the speech marks. Added the operator in the correct spot.
 
 ## 3. Repeatable checks and local hook
 
