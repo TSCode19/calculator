@@ -17,24 +17,31 @@ def process_calculation(operation, a_text, b_text):
     Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
     See the brief for the full contract. You may add small helper functions.
     """
-	a_text.replace("	", "")
-	a_text.replace(" ", "")
-	b_text.replace("	", "")
-	b_text.replace(" ", "")
-	if(a_text == ""):
-		return("Error")
-	if(b_text == ""):
-		return("Error")
-	numA = int(a_text)
-	numB = int(b_text)
-	operation.replace("	", "")
-	operation.replace(" ", "")
-	if(operation == "+"):
-		return("Ok ",  add(numA, numB))
-	if(operation == "*"):
-		return("Ok ", multiply(numA, numB))
-	if(operation == "/"):
-		return("Ok ", divide(numA, numB))
-	if(operation == "-"):
-		return("Ok ", subtract(numA, numB))
+    a_text = a_text.strip()
+    b_text = b_text.strip()
+
+    try:
+        numA = float(a_text)
+        numB = float(b_text)
+    except ValueError:
+        return ("Error", "", "INVALID_NUMBER")
+
+    operation = operation.strip()
+    if operation == "+":
+        return("Ok ",  add(numA, numB), "")
+
+    if operation == "*":
+        return("Ok ", multiply(numA, numB), "")
+
+    if operation == "/":
+        if numB != 0:
+            return("Ok ", divide(numA, numB), "")
+        else:
+            return("Error", "", "DIVISION_BY_ZERO")
+
+    if operation == "-":
+        return("Ok ", subtract(numA, numB), "")
+
+    else:
+        return("Error", "", "UNKNOWN_OPERATION")
     raise NotImplementedError("Complete process_calculation for the coursework")

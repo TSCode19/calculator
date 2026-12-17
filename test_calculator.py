@@ -1,4 +1,5 @@
 from calculator import main, add, subtract, multiply, divide, CircleArea
+from batch_calculator import process_calculation
 
 def test_add():
 	assert add(2, 3) == 5
@@ -23,3 +24,7 @@ def test_divide_uneven():
 
 def test_circleArea():
 	assert CircleArea(-4) == "Error"
+
+def test_white_space():
+	assert process_calculation("+", " ", "3") == ("Error", "", "INVALID_NUMBER")
+	assert process_calculation("+", "3", " ") == ("Error", "", "INVALID_NUMBER")

@@ -1,6 +1,7 @@
 # SCCM4910 lab project - a four-operation calculator
 
-def add(a, b):
+
+def add (a, b):
 	return a + b
 
 def subtract(a, b):
@@ -22,17 +23,14 @@ def main():
 	while True:
 		a = float(input("First number : "))
 		op = input("Operator (+ - * /): ")
-		b = float(input("Second number: "))
+		b = input("Second number: ")
 		if op == "+":
-			print("Result:", add(a, b))
+			return add(a, b)
 		elif op == "-":
-			print("Result:", subtract(a, b))
-		elif op == "*":
-			print("Result:", multiply(a, b))
+			return subtract(a, b)
+		elif op == "x":
+			return multiply(a, b)
 		elif op == "/":
-			print("Result:", divide(a, b))
-		else:
-			print("Unknown operator:", op)
-
+			return divide(a, b)
 if __name__ == "__main__":
 	main() 
