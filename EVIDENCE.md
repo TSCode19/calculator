@@ -38,11 +38,11 @@ https://github.com/TSCode19/calculator/actions/runs/49578224203
 
 ## 3. Repeatable checks and local hook
 
-- Common check script: [path and invocation used locally and in CI]
-- Prerequisites and hook installation: [commands or README reference]
-- Blocked commit attempt: [short transcript, base commit and working-tree state]
-- Permitted commit after the fix: [short transcript and resulting hash]
-- Hook limitations and independent CI checks: [your explanation]
+- Common check script: path: ~/h-drive/calculator    run: ./check.sh
+- Prerequisites and hook installation: [commands or README reference] python and pytest must be installed and you activate the hook by doing 'git config core.hooksPath hooks'
+- Blocked commit attempt: [short transcript, base commit and working-tree state] I changed one of the test so that the ERROR was ERROr instead so that the test would fail
+- Permitted commit after the fix: [short transcript and resulting hash] I changed the error check back to it being all caps, (both terminal messages in evidence folder
+- Hook limitations and independent CI checks: [your explanation] If your logic and tests are wrong the hook file is going to let the commit through anyways so there was no point of it being there in the first place anyway
 
 The hook may use the same failure case as section 2 or another case. A blocked
 commit attempt has no new commit hash; identify its base commit and changes.
