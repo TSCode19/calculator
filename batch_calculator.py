@@ -24,24 +24,24 @@ def process_calculation(operation, a_text, b_text):
         numA = float(a_text)
         numB = float(b_text)
     except ValueError:
-        return ("Error", "", "INVALID_NUMBER")
+        return ("ERROR", "", "INVALID_NUMBER")
 
     operation = operation.strip()
-    if operation == "+":
-        return("Ok ",  add(numA, numB), "")
+    if operation == "add":
+        return("OK",  add(numA, numB), "")
 
-    if operation == "*":
-        return("Ok ", multiply(numA, numB), "")
+    if operation == "multiply":
+        return("OK", multiply(numA, numB), "")
 
-    if operation == "/":
+    if operation == "divide":
         if numB != 0:
-            return("Ok ", divide(numA, numB), "")
+            return("OK", divide(numA, numB), "")
         else:
-            return("Error", "", "DIVISION_BY_ZERO")
+            return("ERROR", "", "DIVISION_BY_ZERO")
 
-    if operation == "-":
-        return("Ok ", subtract(numA, numB), "")
+    if operation == "subtract":
+        return("OK", subtract(numA, numB), "")
 
     else:
-        return("Error", "", "UNKNOWN_OPERATION")
+        return("ERROR", "", "UNKNOWN_OPERATION")
     raise NotImplementedError("Complete process_calculation for the coursework")

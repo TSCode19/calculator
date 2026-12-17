@@ -26,5 +26,5 @@ def test_circleArea():
 	assert CircleArea(-4) == "Error"
 
 def test_white_space():
-	assert process_calculation("+", " ", "3") == ("Error", "", "INVALID_NUMBER")
-	assert process_calculation("+", "3", " ") == ("Error", "", "INVALID_NUMBER")
+	assert process_calculation("add", " ", "3") == ("ERROR", "", "INVALID_NUMBER")
+	assert process_calculation("add", "3", " ") == ("ERROR", "", "INVALID_NUMBER")
