@@ -1,0 +1,5 @@
+#!/bin/bash
+
+echo "running coursework checks before commiting"
+
+./scripts/check.sh
